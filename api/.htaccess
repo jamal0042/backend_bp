@@ -1,0 +1,11 @@
+    # backend_bp/api/.htaccess
+
+    RewriteEngine On
+    # Définissez la base de réécriture pour le dossier 'api'
+    RewriteBase /backend_bp/api/
+
+    # Rediriger tout le trafic vers index.php sauf les fichiers et dossiers existants
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+    

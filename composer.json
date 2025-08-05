@@ -1,0 +1,19 @@
+{
+    "name": "yourname/boomplan-backend",
+    "description": "Backend API for BoomPlan event management application in PHP",
+    "type": "project",
+    "license": "ISC",
+    "autoload": {
+        "psr-4": {
+            "App\\": "api/",
+            "Config\\": "config/",
+            "Models\\": "models/",
+            "Controllers\\": "controllers/",
+            "Middleware\\": "middleware/",
+            "Utils\\": "utils/"
+        }
+    },
+    "require": {
+        "firebase/php-jwt": "^6.10"
+    }
+}
